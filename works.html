@@ -7,7 +7,7 @@
   <title>攝影 — 戴文軒 TAI MAN HIN</title>
   <meta name="description" content="我在澳門拍攝夜景，喜歡用長曝光記錄海面上的光影。我也製作動畫和互動網站，讓觀眾用手勢探索全景，在模擬環境中動手實驗。">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://taimhin.github.io/works.html">
+  <meta property="og:url" content="https://taimhin.github.io/works">
   <meta property="og:title" content="攝影 — 戴文軒 TAI MAN HIN">
   <meta property="og:description" content="我在澳門拍攝夜景，喜歡用長曝光記錄海面上的光影。我也製作動畫和互動網站，讓觀眾用手勢探索全景，在模擬環境中動手實驗。">
   <meta property="og:image" content="https://taimhin.github.io/assets/images/og-cover.jpg">
@@ -15,10 +15,18 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://taimhin.github.io/assets/images/og-cover.jpg">
-  <link rel="canonical" href="https://taimhin.github.io/works.html">
+  <link rel="canonical" href="https://taimhin.github.io/works">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   
   <script>
+   // Old bookmarks keep the same search parameters and selected work.
+   if (/^https?:$/.test(location.protocol) && location.pathname.endsWith('/works.html')) {
+     try {
+       const clean=new URL(location.href);
+       clean.pathname=clean.pathname.slice(0,clean.pathname.lastIndexOf('/')+1)+'works';
+       history.replaceState(history.state,'',clean.href);
+     } catch {}
+   }
    const root=document.documentElement;
    root.classList.replace("no-js","js");
    try {
@@ -37,14 +45,14 @@
 <body id="top" data-page="works" data-title-zh="攝影 — 戴文軒 TAI MAN HIN" data-title-en="Photography — Tai Man Hin" data-desc-zh="我在澳門拍攝夜景，喜歡用長曝光記錄海面上的光影。我也製作動畫和互動網站，讓觀眾用手勢探索全景，在模擬環境中動手實驗。" data-desc-en="I photograph Macau after dark, using long exposures to catch the light on the water. I also make animated shorts and build interactive websites for exploring places and testing ideas.">
 <a class="skip" href="#main"><span class="" data-zh="跳至內容" data-en="Skip to content">跳至內容</span></a>
 <header class="mast">
- <a class="brand" href="index.html" aria-label="戴文軒・首頁" data-label-zh="戴文軒・首頁" data-label-en="Tai Man Hin · Home"><svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="burst"><path d="M29.00 24.00L47.00 24.00M31.85 25.56L39.69 27.12M43.62 27.90l0.1 0.1M28.62 25.91L42.48 31.65M33.15 30.11L38.13 33.44M27.54 27.54L39.56 39.56M28.44 30.65L32.89 37.30M35.11 40.63l0.1 0.1M25.91 28.62L31.65 42.48M26.15 34.79L26.73 37.73M24.00 29.00L24.00 47.00M22.44 31.85L20.88 39.69M20.10 43.62l0.1 0.1M22.09 28.62L16.35 42.48M17.89 33.15L14.56 38.13M20.46 27.54L8.44 39.56M17.35 28.44L10.70 32.89M7.37 35.11l0.1 0.1M19.38 25.91L5.52 31.65M13.21 26.15L10.27 26.73M19.00 24.00L1.00 24.00M16.15 22.44L8.31 20.88M4.38 20.10l0.1 0.1M19.38 22.09L5.52 16.35M14.85 17.89L9.87 14.56M20.46 20.46L8.44 8.44M19.56 17.35L15.11 10.70M12.89 7.37l0.1 0.1M22.09 19.38L16.35 5.52M21.85 13.21L21.27 10.27M24.00 19.00L24.00 1.00M25.56 16.15L27.12 8.31M27.90 4.38l0.1 0.1M25.91 19.38L31.65 5.52M30.11 14.85L33.44 9.87M27.54 20.46L39.56 8.44M30.65 19.56L37.30 15.11M40.63 12.89l0.1 0.1M28.62 22.09L42.48 16.35M34.79 21.85L37.73 21.27" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>戴文軒<small>TAI MAN HIN</small></span></a>
- <nav id="nav" aria-label="主選單" data-label-zh="主選單" data-label-en="Main navigation"><a href="index.html" ><span class="" data-zh="首頁" data-en="Home">首頁</span></a>
-<a href="works.html" aria-current="page"><span class="" data-zh="攝影" data-en="Photography">攝影</span></a>
-<a href="videos.html" ><span class="" data-zh="影片" data-en="Films">影片</span></a>
-<a href="projects.html" ><span class="" data-zh="專題" data-en="Projects">專題</span></a>
-<a href="lab.html" ><span class="" data-zh="TAI LAB" data-en="TAI LAB">TAI LAB</span></a>
-<a href="about.html" ><span class="" data-zh="關於我" data-en="About">關於我</span></a>
-<a href="contact.html" ><span class="" data-zh="聯絡" data-en="Contact">聯絡</span></a>
+ <a class="brand" href="./" aria-label="戴文軒・首頁" data-label-zh="戴文軒・首頁" data-label-en="Tai Man Hin · Home"><svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="burst"><path d="M29.00 24.00L47.00 24.00M31.85 25.56L39.69 27.12M43.62 27.90l0.1 0.1M28.62 25.91L42.48 31.65M33.15 30.11L38.13 33.44M27.54 27.54L39.56 39.56M28.44 30.65L32.89 37.30M35.11 40.63l0.1 0.1M25.91 28.62L31.65 42.48M26.15 34.79L26.73 37.73M24.00 29.00L24.00 47.00M22.44 31.85L20.88 39.69M20.10 43.62l0.1 0.1M22.09 28.62L16.35 42.48M17.89 33.15L14.56 38.13M20.46 27.54L8.44 39.56M17.35 28.44L10.70 32.89M7.37 35.11l0.1 0.1M19.38 25.91L5.52 31.65M13.21 26.15L10.27 26.73M19.00 24.00L1.00 24.00M16.15 22.44L8.31 20.88M4.38 20.10l0.1 0.1M19.38 22.09L5.52 16.35M14.85 17.89L9.87 14.56M20.46 20.46L8.44 8.44M19.56 17.35L15.11 10.70M12.89 7.37l0.1 0.1M22.09 19.38L16.35 5.52M21.85 13.21L21.27 10.27M24.00 19.00L24.00 1.00M25.56 16.15L27.12 8.31M27.90 4.38l0.1 0.1M25.91 19.38L31.65 5.52M30.11 14.85L33.44 9.87M27.54 20.46L39.56 8.44M30.65 19.56L37.30 15.11M40.63 12.89l0.1 0.1M28.62 22.09L42.48 16.35M34.79 21.85L37.73 21.27" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>戴文軒<small>TAI MAN HIN</small></span></a>
+ <nav id="nav" aria-label="主選單" data-label-zh="主選單" data-label-en="Main navigation"><a href="./" ><span class="" data-zh="首頁" data-en="Home">首頁</span></a>
+<a href="works" aria-current="page"><span class="" data-zh="攝影" data-en="Photography">攝影</span></a>
+<a href="videos" ><span class="" data-zh="影片" data-en="Films">影片</span></a>
+<a href="projects" ><span class="" data-zh="專題" data-en="Projects">專題</span></a>
+<a href="lab" ><span class="" data-zh="TAI LAB" data-en="TAI LAB">TAI LAB</span></a>
+<a href="about" ><span class="" data-zh="關於我" data-en="About">關於我</span></a>
+<a href="contact" ><span class="" data-zh="聯絡" data-en="Contact">聯絡</span></a>
 </nav>
  <div class="utilities">
   <button id="lang" lang="en" aria-label="Switch to English">EN</button><i></i>
@@ -187,7 +195,7 @@
 </section><section class="behind pad" id="behind" aria-labelledby="behind-title">
   <div class="behind-line">
     <h2 class="heading" id="behind-title"><span lang="zh-Hant">拍攝手記</span><em lang="en">Field Notes</em></h2>
-    <a href="works.html#work-04" data-photo="04" class="cta"><span data-zh="查看作品 04" data-en="View photo 04">查看作品 04</span><svg class="icon upRight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5.5 5H19v13.5"/></svg></a>
+    <a href="works#work-04" data-photo="04" class="cta"><span data-zh="查看作品 04" data-en="View photo 04">查看作品 04</span><svg class="icon upRight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5.5 5H19v13.5"/></svg></a>
   </div>
   <div class="behind-layout">
     <figure class="behind-figure">
